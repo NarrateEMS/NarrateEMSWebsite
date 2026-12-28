@@ -26,7 +26,7 @@ export const example = {
   ],
   fields: [
     ["Chief complaint", "Left wrist pain after fall"],
-    ["Mechanism", "Fall from standing"],
+    ["Mechanism", "Fall at home"],
     ["Mental status", "Alert, oriented x4"],
     ["Head strike", "No"],
     ["Blood pressure", "138/84"],
